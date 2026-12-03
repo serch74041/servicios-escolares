@@ -1,0 +1,38 @@
+# Sistema de Servicios Escolares – UAEM
+
+## Descripción
+Proyecto académico simulado para la materia **Administración de Proyectos**, correspondiente al **5.º semestre** de la Universidad Autónoma del Estado de Morelos (UAEM).
+
+El objetivo del proyecto es organizar y documentar la planeación de un sistema de servicios escolares que facilite tareas académicas como la gestión de estudiantes, materias, calificaciones y el acceso mediante autenticación.
+
+> **Nota:** Este repositorio se utiliza con fines académicos y de planificación. Las funcionalidades descritas son propuestas del proyecto; no se afirma que exista una aplicación implementada.
+
+## Alcance propuesto
+- Diseñar la estructura de una base de datos para estudiantes y materias.
+- Definir un mecanismo de inicio de sesión.
+- Plantear el registro y la consulta de información de estudiantes.
+- Diseñar una interfaz de consulta de calificaciones.
+- Documentar la organización y seguimiento de tareas mediante Trello.
+
+## Organización del proyecto
+Las tareas se administran en un tablero Trello con las listas:
+- Backlog
+- Por hacer
+- En progreso
+- Terminado
+
+Tablero: [Sistema de Servicios Escolares – UAEM](https://trello.com/b/2mSiCGX1/sistema-de-servicios-escolares-uaem)
+
+## Tecnologías y herramientas
+- **GitHub:** control de versiones y alojamiento de la documentación.
+- **Trello:** organización visual y seguimiento de actividades.
+- **Overleaf / LaTeX:** elaboración del reporte académico.
+- **SQL:** diseño propuesto de la base de datos.
+
+## Contexto académico
+- **Institución:** Universidad Autónoma del Estado de Morelos (UAEM)
+- **Materia:** Administración de Proyectos
+- **Grupo:** 5.º semestre
+
+## Estado
+Proyecto en etapa de organización y documentación. El repositorio podrá ampliarse con requerimientos, diagramas, scripts SQL y otros artefactos conforme avance la actividad.
